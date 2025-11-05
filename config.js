@@ -1,9 +1,9 @@
 /*
  * Lady-Mina WhatsApp Bot
  * @description Open source WhatsApp bot based on Node.js and Baileys.
- * @author      གྷ OmegaTech <https://github.com/Omegatech-01>
- * @co-author   གྷ Lady-Mina Team <https://chat.whatsapp.com/FiGcVHByvd28Z1sT1OxWIY>
- * @copyright   © 2025 OmegaTech & Lady-Mina Team
+ * @author      གྷ TechNova <https://github.com/MKGOD11>
+ * @co-author   གྷ TechNova Team <https://chat.whatsapp.com/L7i70aSoaGS4z5tG6I08iX?mode=wwt>
+ * @copyright   © 2025 TechNova & DevLoner Team
  * @license     Apache License 2.0
  * 
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -26,20 +26,20 @@ import { fileURLToPath } from 'url'
 global.config = {
     /*============== STAFF ==============*/
     owner: [
-        ['23279729810', 'OmegaTech 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥', true],
-        ['989162872327', 'OmegaTech', true], // true: Mods
-        ['989162872327', 'Queen-bella', false] // false: owner
+        ['2347014270545', 'TechNova 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥', true],
+        ['', 'TechNova-mrs', true], // true: Mods
+        ['', 'Queen-Nova', false] // false: owner
     ],
     jids: [
         "120363420994100703@g.us", // Updated tag status WhatsApp
         "120363382653504904@g.us"  // Updated channel ID
     ],
     newsletter: '120363382653504904@newsletter',
-    website: 'https://dixonomega.tech',
-    group: 'https://chat.whatsapp.com/FiGcVHByvd28Z1sT1OxWIY',
+    website: '',
+    group: 'https://chat.whatsapp.com/L7i70aSoaGS4z5tG6I08iX?mode=wwt',
     logo: "https://",
     /*============= PAIRING =============*/
-    pairingNumber: '989162872327',
+    pairingNumber: '2347014270545',
     pairingAuth: true,
     /*============== API ==============*/
     APIs: {
@@ -72,11 +72,11 @@ global.config = {
         }
     },
     /*============== MSG ==============*/
-    watermark: 'Lady-Mina',
-    author: 'OmegaTech',
+    watermark: 'Queen-Nova',
+    author: 'TechNova',
     errorMsg: '*⚠️ Error.*',
-    stickpack: 'Omega',
-    stickauth: '© Lady-Mina',
+    stickpack: 'TechNova',
+    stickauth: '© Queen-Nova',
 }
 global.loading = async (m, conn, back = false) => {
     if (!back) {
